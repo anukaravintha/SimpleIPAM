@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Runtime data (never commit inventory, credentials, logs or session secret)
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+.secret_key
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+.test-data/
+.local-data/
